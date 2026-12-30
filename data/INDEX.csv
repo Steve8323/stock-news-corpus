@@ -135,3 +135,4 @@ date,records,sources,top_event_types,notes
 2026-12-24,10,7,"market_move, macro, crypto","Thin sweep: Dec 23 Dow first close above 50,000, S&P 7,378 +0.8% on US-China truce extension; PCE 3.8%, Fed 4-4.25%, 10y ~5.02%; BTC ~$46K"
 2026-12-25,2,2,"market_move, other","Christmas holiday, US markets closed; thin sweep; last sourced close Dec 23 S&P 7,378, Dow 50,106"
 2026-12-29,2,2,"market_move","Very thin sweep: search returned conflicting Dec 28 closes so levels left null; Christmas week closed higher, year-end holiday trading"
+2026-12-30,3,3,"market_move","Very thin sweep: search returned no Dec 29/30 coverage; Dec 28 close S&P 7,419 -0.2% on US strikes on Cuba and tech pullback; Fed minutes Wed, markets closed Fri"
